@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles.css">
+    <script src="cont.js"></script>
+</head>
+<body>
+    <fieldset><legend>evaluation d'un modele:</legend>
+    N° permis: <br>
+    <input type="text" name="" id="">
+    modele teste: <br>
+    <input type="text" name="" id="">
+    notes attribuees: <br>
+    securite: <br>
+    <input type="range" name="securite" id="securite" min="0" max="5" value="0" oninput="charger()"> 
+    <img id="imgsecurite" src="0.png" alt="note securite"><br>
+    conduite:  <br>
+    <input type="range" name="conduite" id="conduit" min="0" max="5" value="0" oninput="charger()"> 
+    <img id="imgconduite" src="0.png" alt="note conduite"><br>
+    confort: <br>
+    <input type="range" name="confort" id="confort" min="0" max="5" value="0" oninput="charger()"> 
+    <img id="imgconfort" src="0.png" alt="note confort"><br>
+    je ne suis pas un robot: <br>
+    <input type="checkbox" name="" id=""> <br>
+    <button type="reset">Annuler</button> <button type="submit" onclick="verif2()"></button>
+</fieldset>
+</body>
+</html>
+
